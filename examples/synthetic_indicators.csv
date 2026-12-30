@@ -1,0 +1,5 @@
+indicator,type,source,confidence,status,synthetic,note
+192.0.2.10,ipv4,fictional-auth-log,low,unverified,true,Illustrative unexplained login source
+198.51.100.25,ipv4,fictional-ticket,moderate,corroborated,true,Matched two constructed evidence records
+analyst-demo.example,domain,fictional-email-report,moderate,unverified,true,Illustrative domain for evidence review
+benign-demo.example,domain,fictional-allowlist,high,disproved,true,Constructed example of a dismissed suspicion
